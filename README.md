@@ -1,7 +1,6 @@
-# PROVA TIN2-A
->[!NOTE]
-> - Victor e David
-> - TIN2A
+# PROVA 
+>[!WARNING]
+> -ESTA COPIA E APENAS A FIM DE ESTUDOS
 
 ------
 
