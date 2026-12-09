@@ -1,7 +1,7 @@
 # PROVA 
 >[!WARNING]
-> - ESTA COPIA E APENAS A FIM DE ESTUDOS KKKKKK
->
+> - ESTA COPIA E APENAS A FIM DE ESTUDOS 
+> - Qualquer plagio não e culpa Minha.
 > - ChSVictor
 ------
 
